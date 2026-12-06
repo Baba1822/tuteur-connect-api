@@ -1,0 +1,6 @@
+{"date":"2026-12-04T00:27:15.855Z","action":"COMPTE_SUSPENDU","adminId":1,"cibleId":2,"cibleEmail":"babakeita386@gmail.com"}
+{"date":"2026-12-04T00:27:21.311Z","action":"COMPTE_REACTIVE","adminId":1,"cibleId":2,"cibleEmail":"babakeita386@gmail.com"}
+{"date":"2026-12-04T00:27:25.487Z","action":"COMPTE_SUPPRIME","adminId":1,"cibleId":2,"cibleEmail":"babakeita386@gmail.com","cibleRole":"client"}
+{"date":"2026-12-04T00:27:30.719Z","action":"COMPTE_SUPPRIME","adminId":1,"cibleId":3,"cibleEmail":"conde128@gmail.com","cibleRole":"client"}
+{"date":"2026-12-04T00:27:34.422Z","action":"COMPTE_SUPPRIME","adminId":1,"cibleId":5,"cibleEmail":"fofana@gmail.com","cibleRole":"repetiteur"}
+{"date":"2026-12-04T00:27:38.254Z","action":"COMPTE_SUPPRIME","adminId":1,"cibleId":4,"cibleEmail":"keita138@gmail.com","cibleRole":"repetiteur"}
